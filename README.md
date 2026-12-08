@@ -78,3 +78,6 @@ Neuro Nest AI is a simple job application form created using HTML. This project 
 - Understood different input types.
 - Learned to use radio buttons and checkboxes.
 - Practiced
+## Conclusion
+
+This project demonstrates the creation of a job application form using basic HTML elements. It provides a simple interface for collecting applicant details and helps develop fundamental web development skills
