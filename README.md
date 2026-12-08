@@ -1,16 +1,16 @@
-Neuro Nest AI – Application Form
+#Neuro Nest AI – Application Form
 
-Project Overview
+##Project Overview
 
 Neuro Nest AI is a simple job application form created using HTML. This project allows applicants to enter their personal information, educational qualifications, skills, and job details through an online application form.
 
-Technologies Used
+##Technologies Used
 
 - HTML5
 - Visual Studio Code
 - Web Browser
 
-Features
+##Features
 
 1. Company Details
 
@@ -69,7 +69,7 @@ HTML Elements Used
 - "<br>" – Inserts a line break.
 - "<center>" – Aligns content to the center.
 
-How to Run the Project
+##How to Run the Project
 
 1. Download or clone the project.
 2. Open the project folder in Visual Studio Code.
@@ -77,7 +77,7 @@ How to Run the Project
 4. Run the HTML file using a web browser.
 5. Fill in the required application details.
 
-Learning Outcomes
+##Learning Outcomes
 
 - Learned to create an HTML form.
 - Understood different input types.
@@ -86,7 +86,7 @@ Learning Outcomes
 - Learned to insert images using the img tag.
 - Understood the basic structure of an HTML document.
 
-Conclusion
+##Conclusion
 
 This project demonstrates the creation of a job application form using basic HTML elements. It provides a simple interface for collecting applicant details and helps develop fundamental web development skills.
 
